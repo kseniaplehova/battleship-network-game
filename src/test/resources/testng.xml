@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="BattleshipTestSuite" verbose="1" parallel="none">
+
+    <test name="ModelTests" preserve-order="true">
+        <classes>
+            <class name="com.example.battleship.model.CellStateTest"/>
+            <class name="com.example.battleship.model.ShipTypeTest"/>
+            <class name="com.example.battleship.model.GameStateTest"/>
+            <class name="com.example.battleship.model.ShotResultTest"/>
+            <class name="com.example.battleship.model.ShipTest"/>
+            <class name="com.example.battleship.model.BoardTest"/>
+            <class name="com.example.battleship.model.ShipPlacementTest"/>
+        </classes>
+    </test>
+
+    <test name="ProtocolTests" preserve-order="true">
+        <classes>
+            <class name="com.example.battleship.server.protocol.MessageTypeTest"/>
+            <class name="com.example.battleship.server.protocol.MessageTest"/>
+            <class name="com.example.battleship.server.protocol.ProtocolCodecTest"/>
+        </classes>
+    </test>
+
+    <test name="ServerTests" preserve-order="true">
+        <classes>
+            <class name="com.example.battleship.server.BattleshipServerTest"/>
+            <class name="com.example.battleship.server.GameManagerTest"/>
+            <class name="com.example.battleship.server.ClientHandlerTest"/>
+            <class name="com.example.battleship.server.GameSessionTest"/>
+        </classes>
+    </test>
+
+    <test name="ClientTests" preserve-order="true">
+        <classes>
+            <class name="com.example.battleship.client.BattleshipClientTest"/>
+            <class name="com.example.battleship.client.ClientConnectionTest"/>
+            <class name="com.example.battleship.client.ClientControllerTest"/>
+        </classes>
+    </test>
+
+    <test name="UITests" preserve-order="true">
+        <classes>
+            <class name="com.example.battleship.client.ui.ConsoleUITest"/>
+        </classes>
+    </test>
+
+    <test name="FxTests" preserve-order="true">
+        <classes>
+            <class name="com.example.battleship.client.ui.fx.GridViewTest"/>
+            <class name="com.example.battleship.client.ui.fx.GameViewTest"/>
+            <class name="com.example.battleship.client.ui.fx.FxControllerBinderTest"/>
+            <class name="com.example.battleship.client.ui.fx.BattleshipAppTest"/>
+        </classes>
+    </test>
+
+    <test name="ConfigTests">
+        <classes>
+            <class name="com.example.battleship.config.AppConfigTest"/>
+        </classes>
+    </test>
+
+    <test name="UtilTests">
+        <classes>
+            <class name="com.example.battleship.util.LoggerFactoryTest"/>
+        </classes>
+    </test>
+
+</suite>

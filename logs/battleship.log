@@ -1,0 +1,89 @@
+2026-05-24 21:48:02.796 [Battleship-Network-Thread] INFO  com.example.battleship.client.ClientConnection - Попытка установить соединение с сервером localhost:5555
+2026-05-24 21:48:02.801 [Battleship-Network-Thread] INFO  com.example.battleship.client.ClientConnection - Соединение успешно установлено
+2026-05-24 21:48:02.803 [Thread-3] INFO  com.example.battleship.client.ClientConnection - Запущен фоновый поток чтения сетевых пакетов
+2026-05-24 21:48:02.817 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: GAME_START:PLAYER1
+2026-05-24 21:48:02.821 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [GAME_START] с данными: 'PLAYER1'
+2026-05-24 21:48:02.823 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от се�2026-05-24 21:48:02.834 [main] INFO  com.example.battleship.server.BattleshipServer - Ожидание нового подключения...
+2026-05-24 21:48:12.077 [ClientHandler-55172] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:4,2
+2026-05-24 21:48:13.649 [ClientHandler-55178] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:4,4
+2026-05-24 21:48:15.213 [ClientHandler-55172] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:5,9
+2026-05-24 21:48:16.537 [ClientHandler-55178] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:6,1
+2026-05-24 21:48:20.544 [ClientHandler-55178] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:8,3
+2026-05-24 21:48:21.651 [ClientHandler-55178] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:8,4
+2026-05-24 21:48:22.840 [ClientHandler-55178] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:8,5
+2026-05-24 21:48:24.604 [ClientHandler-55172] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:2,4
+2026-05-24 21:48:25.902 [ClientHandler-55178] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:8,2
+2026-05-24 21:48:26.995 [ClientHandler-55178] DEBUG com.example.battleship.server.ClientHandler - Получена сырая строка: SHOT:8,1
+2026-05-24 21:48:29.404 [ClientHandler-55178] INFO  com.example.battleship.server.ClientHandler - Закрытие ресурсов для клиента.
+2026-05-24 21:48:30.508 [ClientHandler-55172] INFO  com.example.battleship.server.ClientHandler - Закрытие ресурсов для клиента.
+example.battleship.client.ClientConnection - Отправка сообщения серверу: SHOT:4,4
+2026-05-2026-05-24 21:48:13.650 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: ENEMY_SHOT:4,4:MISS
+2026-05-24 21:48:13.651 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [ENEMY_SHOT] с данными: '4,4:M2026-02026-05-24 21:48:13.652 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI отображает вражеский выстрел: 4,4:MISS
+2026-05-24 21:48:13.652 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:YOU
+2026-05-24 21:48:13.653 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'YOU'
+2026-05-24 21:48:13.653 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: true
+2026-2026-05-24 21:48:15.214 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: ENEMY_SHOT:5,9:MISS
+2026-05-24 21:48:15.214 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [ENEMY_SHOT] с данными: '5,9:MISS'
+2026-05-24 21:48:15.214 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:YOU
+2026-05-24 21:48:15.214 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'YOU'
+2026-05-24 21:48:15.214 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI отображает вражеский выстрел: 5,9:MISS
+2026-05-24 21:48:15.216 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: true
+2026-05-24 21:48:16.536 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - Игрок инициировал клик по клетке (6, 1) поля противника
+2026-05-24 21:48:16.536 [JavaFX Application Thread] DEBUG com.example.battleship.client.ClientConnection - Отправка сообщения серверу: SHOT:6,1
+2026-05-2026-05-24 21:48:16.559 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: ENEMY_SHOT:6,1:SUNK
+2026-05-24 21:48:16.560 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [ENEMY_SHOT] с данными: '6,1:SUNK'
+2026-05-24 21:48:16.560 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:ENEMY
+2026-05-24 21:48:16.561 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'ENEMY'
+2026-05-24 21:48:16.562 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI отображает вражеский выстрел: 6,1:SU20262026-05-24 21:48:16.565 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: fa2026-2026-05-24 21:48:20.546 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: ENEMY_SHOT:8,3:HIT
+2026-05-24 21:48:20.546 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [ENEMY_SHOT] с данными: '8,3:HIT'
+2026-05-24 21:48:20.546 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:ENEMY
+2026-05-24 21:48:20.546 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI отображает вражеский выстрел: 8,3:HIT
+2026-05-24 21:48:20.547 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'ENEMY'
+2026-05-24 21:48:20.548 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: false
+2026-05-24 21:48:21.653 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: ENEMY_SHOT:8,4:HIT
+2026-05-24 21:48:21.653 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [ENEMY_SHOT] с данными: '8,4:HIT'
+2026-05-24 21:48:21.653 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:ENEMY
+2026-05-24 21:48:21.653 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI отображает вражеский выстрел: 8,4:HIT
+2026-05-24 21:48:21.653 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'ENEMY'
+2026-05-24 21:48:21.654 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: false
+2026-05-24 21:48:22.841 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: ENEMY_SHOT:8,5:MISS
+2026-05-24 21:48:22.842 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [ENEMY_SHOT] с данными: '8,5:MISS'
+2026-05-24 21:48:22.842 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:YOU
+2026-05-24 21:48:22.842 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI отображает вражеский выстрел: 8,5:MISS
+2026-05-24 21:48:22.842 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'YOU'
+2026-05-24 21:48:22.843 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: true
+2026-05-24 21:48:24.602 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - Игрок инициировал клик по клетке (2, 4) поля противника
+2026-05-24 21:48:24.603 [JavaFX Application Thread] DEBUG com.example.battleship.client.ClientConnection - Отправка сообщения серверу: SHOT:2,4
+2026-05-24 21:48:24.604 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: SHOT_RESULT:2,4:MISS
+2026-05-24 21:48:24.605 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [SHOT_RESULT] с данными: '2,4:MISS'
+2026-05-24 21:48:24.605 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:ENEMY
+2026-05-24 21:48:24.605 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'ENEMY'
+2026-05-24 21:48:24.605 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI обрабатывает результат выстрела: 2,4:MISS
+2026-05-24 21:48:24.605 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: false
+2026-05-24 21:48:25.903 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: ENEMY_SHOT:8,2:HIT
+2026-05-24 21:48:25.904 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [ENEMY_SHOT] с данными: '8,2:HIT'
+2026-05-24 21:48:25.904 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:ENEMY
+2026-05-24 21:48:25.904 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI отображает вражеский выстрел: 8,2:HIT
+2026-05-24 21:48:25.905 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'ENEMY'
+2026-05-24 21:48:25.905 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: false
+2026-05-24 21:48:26.996 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: ENEMY_SHOT:8,1:SUNK
+2026-05-24 21:48:26.996 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [ENEMY_SHOT] с данными: '8,1:SUNK'
+2026-05-24 21:48:26.996 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: TURN:ENEMY
+2026-05-24 21:48:26.997 [JavaFX Application Thread] DEBUG com.example.battleship.client.ui.fx.FxControllerBinder - UI отображает вражеский выстрел: 8,1:SUNK
+2026-05-24 21:48:26.997 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [TURN] с данными: 'ENEMY'
+2026-05-24 21:48:26.997 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI обновляет состояние хода. Мой ход: false
+2026-05-24 21:48:29.405 [Thread-3] DEBUG com.example.battleship.client.ClientConnection - Получена сырая строка от сервера: GAME_END:Соперник отключился от игры. Победа присуждена вам!
+2026-05-24 21:48:29.405 [Thread-3] INFO  com.example.battleship.client.ClientController - Контроллер обрабатывает событие [GAME_END] с данными: 'Соперник отключился от игры. Победа присуждена вам!'
+2026-05-24 21:48:29.406 [JavaFX Application Thread] INFO  com.example.battleship.client.ui.fx.FxControllerBinder - UI зафиксировал окончание игры: Соперник отключился от игры. Победа присуждена вам!
+2026-05-24 21:48:30.507 [JavaFX Application Thread] INFO  com.example.battleship.client.ClientConnection - Закрытие сетевых ресурсов клиента...
+2026-05-24 21:48:30.508 [JavaFX Application Thread] INFO  com.example.battleship.client.ClientConnection - Сетевые ресурсы успешно очищены
+2026-05-24 21:48:30.509 [Thread-3] WARN  com.example.battleship.client.ClientConnection - Соединение с сервером разорвано: Socket closed
+2026-05-24 21:48:30.509 [Thread-3] INFO  com.example.battleship.client.ClientConnection - Закрытие сетевых ресурсов клиента...
+2026-05-24 21:48:30.509 [Thread-3] INFO  com.example.battleship.client.ClientConnection - Сетевые ресурсы успешно очищены
+2026-05-24 21:48:30.524 [JavaFX Application Thread] INFO  com.example.battleship.client.ClientConnection - Закрытие сетевых ресурсов клиента...
+2026-05-24 21:48:30.525 [JavaFX Application Thread] INFO  com.example.battleship.client.ClientConnection - Сетевые ресурсы успешно очищены
+tion - Соединение с сервером разорвано: Socket closed
+2026-05-24 21:48:29.405 [Thread-3] INFO  com.example.battleship.client.ClientConnection - Закрытие сетевых ресурсов клиента...
+2026-05-24 21:48:29.405 [Thread-3] INFO  com.example.battleship.client.ClientConnection - Сетевые ресурсы успешно очищены
+2026-05-24 21:48:29.426 [JavaFX Application Thread] INFO  com.example.battleship.client.ClientConnection - Закрытие сетевых ресурсов клиента...
+2026-05-24 21:48:29.426 [JavaFX Application Thread] INFO  com.example.battleship.client.ClientConnection - Сетевые ресурсы успешно очищены
